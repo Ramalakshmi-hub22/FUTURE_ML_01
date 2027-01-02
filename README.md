@@ -55,3 +55,13 @@ Online Retail II - UCI Machine Learning Repository.
 ## Limitations
 
 The model uses limited monthly observations and may not capture sudden sales spikes. Forecast values are estimates.
+
+## Visualizations
+
+### Actual vs Predicted Sales
+
+![Actual vs Predicted Sales](outputs/figures/actual_vs_predicted.png)
+
+### Future 6-Month Sales Forecast
+
+![Future Sales Forecast](outputs/figures/future_sales_forecast.png)
